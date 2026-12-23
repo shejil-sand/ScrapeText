@@ -4,6 +4,11 @@ Press **Ctrl + Shift + T**, drag a box around any text on screen, and the text i
 
 It lives in the system tray, uses the OCR engine built into Windows, and needs nothing installed.
 
+## Download
+
+Get `ScrapeText.exe` from the [latest release](https://github.com/shejil-sand/ScrapeText/releases/latest),
+or build it yourself (see Build below). Windows 10 or 11.
+
 ## Use
 
 - Run `ScrapeText.exe`. A blue **T** icon appears in the tray.
@@ -43,3 +48,7 @@ Settings are stored in `%AppData%\ScrapeText\settings.ini`. Capture history is k
 
 More OCR languages: Windows Settings > Time & language > Language & region > add a language with
 its "Optical character recognition" feature. It then shows up under OCR Language.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
